@@ -1,5 +1,5 @@
 # EasyEDA-AI
-Your own GUI control script/utility for integrate (create bridge) of AI-agent into EasyEDA Pro (https://pro.easyeda.com)
+Your own GUI control script/utility for integrate (create bridge) of AI-agent into EasyEDA Pro (https://pro.easyeda.com) on Windows 8 and later
 
 Easily helps to integrate, start and stop the bridge between your AI-agent (Codex, Claude, openClaw between others that supports MCP)
 
