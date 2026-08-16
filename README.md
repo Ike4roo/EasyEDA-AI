@@ -3,7 +3,8 @@ Your own GUI control script/utility for integrate (create bridge) of AI-agent in
 
 Easily helps to integrate, start and stop the bridge between your AI-agent (Codex, Claude, openClaw between others that supports MCP)
 
-First-time run:
+### First-time run:
+
 -1. Make sure you have EasyEDA Pro >3.2.00 version installed and have any AI agent on your machine.
 0. Find 'Bridge.config.psd1', check that paths of your machine are iqual to the file; fix instead.
 1. Open EasyEDA Pro and install extension 'run-api-gateway <version>.eext' from [official 1 EasyEDA](https://github.com/easyeda/eext-run-api-gateway) or [official 2 EasyEDA](https://jlc-ext.com/item/oshwhub/run-api-gateway). in menu of EasyEDA go to 'Advanced -> Extensions Manager -> Installed' -> choose 'Run API Gateway' -> 'Config' -> mark checkboxes 'Allow interactive with external' and 'Show at header menu' (if you want). Close EasyEDA.
@@ -15,7 +16,7 @@ First-time run:
 4. Start EasyEDA manually or using button.
 5. Enjoy
 
-Next runs:
+### Next runs:
 1. Double press 'EasyEDA-Bridge.vbs'
 2. Press 'Start EasyEDA'
 3. Enjoy
