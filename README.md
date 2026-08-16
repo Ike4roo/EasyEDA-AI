@@ -5,17 +5,19 @@ Easily helps to integrate, start and stop the bridge between your AI-agent (Code
 
 ### First-time run:
 
--1. Make sure you have EasyEDA Pro >3.2.00 version installed and have any AI agent on your machine.
-0. Find 'Bridge.config.psd1', check that paths of your machine are iqual to the file; fix instead.
-1. Open EasyEDA Pro and install extension 'run-api-gateway <version>.eext' from [official 1 EasyEDA](https://github.com/easyeda/eext-run-api-gateway) or [official 2 EasyEDA](https://jlc-ext.com/item/oshwhub/run-api-gateway). in menu of EasyEDA go to 'Advanced -> Extensions Manager -> Installed' -> choose 'Run API Gateway' -> 'Config' -> mark checkboxes 'Allow interactive with external' and 'Show at header menu' (if you want). Close EasyEDA.
+0. Make sure you have EasyEDA Pro >3.2.00 version installed and have any AI agent on your machine.
+1. Install [node.js](https://nodejs.org) using system installer.
+2. Download the EasyEDA-AI script archive from Releases, unpack anywhere you need.
+3. Find 'Bridge.config.psd1', check that paths of your machine are iqual to the file; fix instead.
+4. Open EasyEDA Pro and install extension 'run-api-gateway <version>.eext' from [official 1 EasyEDA](https://github.com/easyeda/eext-run-api-gateway) or [official 2 EasyEDA](https://jlc-ext.com/item/oshwhub/run-api-gateway). in menu of EasyEDA go to 'Advanced -> Extensions Manager -> Installed' -> choose 'Run API Gateway' -> 'Config' -> mark checkboxes 'Allow interactive with external' and 'Show at header menu' (if you want). Close EasyEDA.
 <img width="1139" height="685" alt="image" src="https://github.com/user-attachments/assets/59f0197f-1b09-4855-9acb-c5993b0acb1b" />
 
-2. Find 'EasyEDA-Bridge.vbs' and run it. You'll see the GUI window
+5. Find 'EasyEDA-Bridge.vbs' and run it. You'll see the GUI window
 <img width="516" height="310" alt="image" src="https://github.com/user-attachments/assets/82c7333f-50dc-4632-b56e-697ebd9df59d" />
 
-3. Put into 'Template' folder the skill (from downloaded above link) of your agent and press 'Install skill'
-4. Start EasyEDA manually or using button.
-5. Enjoy
+6. Put into 'Template' folder the skill (from downloaded above link) of your agent and press 'Install skill'
+7. Start EasyEDA manually or using button.
+8. Enjoy
 
 ### Next runs:
 1. Double press 'EasyEDA-Bridge.vbs'
