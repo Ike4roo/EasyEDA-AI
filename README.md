@@ -15,7 +15,7 @@ Easily helps to integrate, start and stop the bridge between your AI-agent (Code
 5. Find 'EasyEDA-Bridge.vbs' and run it. You'll see the GUI window
 <img width="516" height="310" alt="image" src="https://github.com/user-attachments/assets/82c7333f-50dc-4632-b56e-697ebd9df59d" />
 
-6. Put into 'Template' folder the skill (from downloaded above link) of your agent and press 'Install skill'
+6. Leave in 'Template' folder the skill you need (see point 2 of this .md) of your agent and press 'Install skill', then 'Start Bridge'
 7. Start EasyEDA manually or using button.
 8. Enjoy
 
