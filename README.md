@@ -7,7 +7,7 @@ Easily helps to integrate, start and stop the bridge between your AI-agent (Code
 
 0. Make sure you have EasyEDA Pro >3.2.00 version installed and have any AI agent on your machine.
 1. Install [node.js](https://nodejs.org) using system installer.
-2. Download the EasyEDA-AI script archive from Releases, unpack anywhere you need.
+2. Download the EasyEDA-AI script archive from Releases, unpack anywhere you need. Go to '.\Template' folder and DELETE the skill you DO NOT need, otherwise will have error. E.g. "I have Codex aap, so I don't need Claude skill" or vice versa.
 3. Find 'Bridge.config.psd1', check that paths of your machine are iqual to the file; fix instead.
 4. Open EasyEDA Pro and install extension 'run-api-gateway <version>.eext' from [official 1 EasyEDA](https://github.com/easyeda/eext-run-api-gateway) or [official 2 EasyEDA](https://jlc-ext.com/item/oshwhub/run-api-gateway). in menu of EasyEDA go to 'Advanced -> Extensions Manager -> Installed' -> choose 'Run API Gateway' -> 'Config' -> mark checkboxes 'Allow interactive with external' and 'Show at header menu' (if you want). Close EasyEDA.
 <img width="1139" height="685" alt="image" src="https://github.com/user-attachments/assets/59f0197f-1b09-4855-9acb-c5993b0acb1b" />
