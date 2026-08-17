@@ -3,7 +3,7 @@
 GUI utility for integrating AI agents with [EasyEDA Pro](https://pro.easyeda.com) on Windows 8 and later.
 
 Helps install agent skills and start, stop and monitor the bridge between EasyEDA Pro and Codex, Claude, OpenClaw or other compatible agents.
-This small utility is used to simplify and organize the original vendor's instruction https://github.com/easyeda/easyeda-api-skill
+This utility is used to simplify and organize the original vendor's instruction https://github.com/easyeda/easyeda-api-skill
 
 ## Version 1.2 and later
 
