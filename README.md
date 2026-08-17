@@ -23,7 +23,8 @@ Helps install agent skills and start, stop and monitor the bridge between EasyED
 
 6. In EasyEDA open `Advanced → Extensions Manager → Installed`, enable the selected connector and allow external interactions. Then fully restart EasyEDA.
 
-<img width="1139" height="685" alt="EasyEDA extension settings" src="https://github.com/user-attachments/assets/59f0197f-1b09-4855-9acb-c5993b0acb1b" />
+<img width="1142" height="780" alt="image" src="https://github.com/user-attachments/assets/f44d0ff4-062b-40ca-946d-48906c64258a" />
+
 
 7. In the GUI:
 
